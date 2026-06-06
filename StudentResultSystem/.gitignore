@@ -1,0 +1,15 @@
+# Compiled output
+out/
+*.class
+
+# JDBC driver jar (too large for GitHub)
+lib/*.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
